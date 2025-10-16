@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Excel Math Academy | DFW Math Tutoring (Grades 5–12, Test Prep)</title>
+  <meta name="description" content="Texas‑certified teacher offering in‑person and online math tutoring across the DFW area. Grades 5–12, Algebra 1 & 2, Geometry, Pre‑Calculus, AP Statistics, STAAR, PSAT, SAT, ACT, TSI prep." />
+  <meta property="og:title" content="Excel Math Academy — DFW Math Tutoring" />
+  <meta property="og:description" content="Where understanding meets excellence. Texas‑certified teacher. Online & in‑person tutoring across DFW." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.excelmathacademy.com" />
+  <meta property="og:image" content="/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231E3A8A'/%3E%3Cpath d='M8 44c9-10 18-15 24-15s13 4 24 15' stroke='%23FBBF24' stroke-width='4' fill='none'/%3E%3Ccircle cx='32' cy='29' r='3' fill='%23FBBF24'/%3E%3C/svg%3E" />
+  <style>
+    :root{
+      --navy:#1E3A8A; /* trust */
+      --gold:#FBBF24; /* success */
+      --ink:#0f172a;  /* slate-900 */
+      --slate:#334155;/* slate-600 */
+      --bg:#ffffff;
+      --muted:#f8fafc; /* slate-50 */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+    a{color:var(--navy);text-decoration:none}
+    a.button{display:inline-block;padding:.85rem 1.15rem;border-radius:999px;font-weight:600}
+    .btn-primary{background:var(--navy);color:#fff}
+    .btn-primary:hover{filter:brightness(1.05)}
+    .btn-outline{border:2px solid var(--navy);color:var(--navy)}
+    .btn-outline:hover{background:#eef2ff}
+    header{position:sticky;top:0;z-index:50;background:#ffffffcc;backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid #e5e7eb}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+    .nav{display:flex;align-items:center;justify-content:space-between;min-height:68px}
+    .brand{display:flex;align-items:center;gap:.6rem}
+    .brand svg{width:34px;height:34px}
+    .brand-name{font-weight:800;letter-spacing:.2px;color:var(--navy)}
+    nav ul{display:flex;gap:1rem;list-style:none;margin:0;padding:0}
+    nav a{font-weight:600;color:var(--ink)}
+    nav a:hover{color:var(--navy)}
+    .hero{background:linear-gradient(135deg,#eef2ff 0%,#ffffff 60%);padding:64px 0 36px;border-bottom:1px solid #e5e7eb}
+    .hero .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+    .kicker{color:var(--navy);font-weight:700;letter-spacing:.6px;text-transform:uppercase;font-size:.9rem}
+    h1{font-size:clamp(28px,4.5vw,46px);line-height:1.1;margin:.35rem 0 1rem}
+    .lead{font-size:clamp(16px,2.2vw,19px);color:var(--slate)}
+    .cta{margin-top:1.2rem;display:flex;gap:.8rem;flex-wrap:wrap}
+    .hero-card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:22px;box-shadow:0 10px 20px rgba(30,58,138,.08)}
+    .hero-card h3{margin:0 0 .5rem}
+    .pill{display:inline-flex;align-items:center;gap:.4rem;background:#f1f5f9;border-radius:999px;padding:.35rem .7rem;font-size:.85rem;margin:.25rem .25rem 0 0}
+    section{padding:64px 0}
+    h2{font-size:clamp(24px,3.6vw,34px);margin:0 0 .6rem}
+    .sub{color:var(--slate);margin:0 0 1rem}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px}
+    .card h3{margin:0 0 .4rem;font-size:1.1rem}
+    .list{margin:.4rem 0 0;padding:0 0 0 18px;color:var(--slate)}
+    .list li{margin:.35rem 0}
+    .highlight{background:linear-gradient(90deg,rgba(251,191,36,.25),rgba(251,191,36,.05));padding:.2rem .45rem;border-radius:.35rem}
+    .cta-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+    .features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .feature{background:#fff;border:1px dashed #e5e7eb;border-radius:14px;padding:16px;text-align:center}
+    .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .quote{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:16px}
+    .contact{background:var(--muted);border-top:1px solid #e5e7eb}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    form{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:18px}
+    label{font-weight:600;font-size:.9rem}
+    input,textarea{width:100%;padding:.8rem;border:1px solid #cbd5e1;border-radius:10px;font:inherit}
+    textarea{min-height:120px}
+    .small{font-size:.85rem;color:var(--slate)}
+    footer{padding:28px 0;background:#0b1222;color:#e2e8f0}
+    .foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+    .foot a{color:#e2e8f0}
+    .badge{display:inline-flex;align-items:center;gap:.45rem;background:#0f1a36;border:1px solid #1f2a4a;padding:.5rem .7rem;border-radius:999px}
+    @media (max-width:960px){
+      .hero .grid{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr 1fr}
+      .features{grid-template-columns:1fr 1fr}
+      .testimonials{grid-template-columns:1fr 1fr}
+      .contact-grid{grid-template-columns:1fr}
+    }
+    @media (max-width:600px){
+      nav ul{display:none}
+      .cards,.features,.testimonials{grid-template-columns:1fr}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Tutor",
+    "name": "Excel Math Academy",
+    "areaServed": "Dallas–Fort Worth Metro Area",
+    "description": "Texas‑certified teacher offering math tutoring (Grades 5–12) and test prep (STAAR, PSAT, SAT, ACT, TSI). In‑person and online.",
+    "url": "https://www.excelmathacademy.com",
+    "email": "tutoring@excelmathacademy.com",
+    "telephone": "+1-972-827-5959",
+    "sameAs": [],
+    "logo": "https://www.excelmathacademy.com/logo.png",
+    "founder": {
+      "@type": "Person",
+      "name": "Mr. Abinet Tibebu"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#top" class="brand" aria-label="Excel Math Academy home">
+        <svg viewBox="0 0 64 64" aria-hidden="true" role="img"><circle cx="32" cy="32" r="28" fill="var(--navy)"/><path d="M10 44c9-10 18-15 22-15s13 4 22 15" stroke="var(--gold)" stroke-width="4" fill="none"/><circle cx="32" cy="29" r="3" fill="var(--gold)"/></svg>
+        <span class="brand-name">Excel Math Academy</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Hero">
+      <div class="wrap">
+        <div class="grid">
+          <div>
+            <div class="kicker">DFW • Online & In‑Person</div>
+            <h1>Where <span class="highlight">understanding</span> meets excellence.</h1>
+            <p class="lead">Texas‑certified teacher with 11+ years of experience. Personalized tutoring for Grades 5–12, Algebra 1 & 2, Geometry, Pre‑Calculus, AP Statistics, and Test Prep (STAAR • PSAT • SAT • ACT • TSI).</p>
+            <div class="cta">
+              <a class="button btn-primary" href="tel:+19728275959">Call (972) 827‑5959</a>
+              <a class="button btn-outline" href="mailto:tutoring@excelmathacademy.com">Email Us</a>
+              <a class="button btn-outline" href="#contact">Book Free Consultation</a>
+            </div>
+            <div class="cta-bar">
+              <span class="pill" title="Certified Texas educator">✅ Texas‑Certified Teacher</span>
+              <span class="pill" title="One-on-one or small groups">👥 1:1 & Small Groups</span>
+              <span class="pill" title="Flexible scheduling">🗓️ Flexible Scheduling</span>
+              <span class="pill" title="Servicing DFW">📍 DFW Metro Area</span>
+            </div>
+          </div>
+          <aside class="hero-card" aria-label="Quick info">
+            <h3>Subjects & Exams</h3>
+            <ul class="list">
+              <li>Grades 5–12 Math (all levels)</li>
+              <li>Algebra 1 & 2 • Geometry • Pre‑Calculus</li>
+              <li>AP Statistics</li>
+              <li>STAAR • PSAT • SAT • ACT • TSI</li>
+            </ul>
+            <h3 style="margin-top:1rem">Why Families Choose Us</h3>
+            <ul class="list">
+              <li>Personalized learning plans</li>
+              <li>Clarity‑first teaching — not memorization</li>
+              <li>Online convenience or in‑person support</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" aria-label="Services">
+      <div class="wrap">
+        <h2>Personalized Tutoring for Every Math Level</h2>
+        <p class="sub">From foundational skills to advanced problem‑solving — we help students build confidence and achieve lasting results.</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Middle School (Grades 5–8)</h3>
+            <ul class="list">
+              <li>Fractions, Decimals, & Ratios</li>
+              <li>Pre‑Algebra foundations</li>
+              <li>Study skills & confidence building</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>High School (Algebra → Pre‑Cal)</h3>
+            <ul class="list">
+              <li>Algebra 1 & 2 • Geometry • Pre‑Calculus</li>
+              <li>Concept mastery with real‑world examples</li>
+              <li>Homework support & test readiness</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>AP Statistics & Test Prep</h3>
+            <ul class="list">
+              <li>AP Statistics (exam‑focused review)</li>
+              <li>STAAR • PSAT • SAT • ACT • TSI</li>
+              <li>Targeted practice & strategies</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="margin-top:22px" class="features">
+          <div class="feature">📚 Customized Learning Plans</div>
+          <div class="feature">💻 Online or In‑Person (DFW)</div>
+          <div class="feature">🧠 Understand, Don’t Memorize</div>
+          <div class="feature">📈 Progress Updates for Parents</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" aria-label="About">
+      <div class="wrap">
+        <h2>Meet Your Tutor — Mr. Abinet Tibebu</h2>
+        <p class="sub">Texas‑Certified Math Educator with 11+ years of classroom experience teaching Algebra 1, Algebra 2, Pre‑Calculus, and AP Statistics.</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Experience</h3>
+            <ul class="list">
+              <li>11+ years teaching in Texas public schools</li>
+              <li>6 years of one‑on‑one tutoring since college</li>
+              <li>Hundreds of students supported across DFW</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Teaching Approach</h3>
+            <ul class="list">
+              <li>Break down complex ideas with clarity</li>
+              <li>Build strong foundations before speed</li>
+              <li>Encourage growth mindset and confidence</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>What to Expect</h3>
+            <ul class="list">
+              <li>Diagnostic check → personalized plan</li>
+              <li>Weekly sessions & targeted practice</li>
+              <li>Simple progress notes for parents</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" aria-label="Testimonials">
+      <div class="wrap">
+        <h2>Parent & Student Feedback</h2>
+        <p class="sub">Real results — improved grades, stronger confidence, and better test performance.</p>
+        <div class="testimonials">
+          <blockquote class="quote">“Mr. Tibebu helped my son raise his Algebra 2 grade from 72 to 90 in one grading period.”<br><span class="small">— Parent, Cedar Hill</span></blockquote>
+          <blockquote class="quote">“Clear explanations and patient teaching. I finally understand Algebra!”<br><span class="small">— 9th Grade Student</span></blockquote>
+          <blockquote class="quote">“AP Stats felt overwhelming, but the targeted review sessions made the exam manageable.”<br><span class="small">— 12th Grade Student</span></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-label="Contact">
+      <div class="wrap">
+        <h2>Ready to Excel?</h2>
+        <p class="sub">Call, email, or send a message — we’ll schedule a free 15‑minute consultation and build a plan that fits.</p>
+        <div class="contact-grid">
+          <div>
+            <div class="card" style="display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+              <span class="badge">📞 (972) 827‑5959</span>
+              <a class="button btn-primary" href="tel:+19728275959">Call Now</a>
+            </div>
+            <div class="card" style="margin-top:12px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+              <span class="badge">✉️ tutoring@excelmathacademy.com</span>
+              <a class="button btn-outline" href="mailto:tutoring@excelmathacademy.com">Email Us</a>
+            </div>
+            <p class="small" style="margin-top:12px">Serving the Dallas–Fort Worth Metro Area • Online & In‑Person</p>
+          </div>
+          <form action="https://formspree.io/f/your-form-id" method="POST" aria-label="Contact form">
+            <input type="hidden" name="site" value="Excel Math Academy">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+              <div>
+                <label for="name">Name</label>
+                <input id="name" name="name" required />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+            </div>
+            <div style="margin-top:10px">
+              <label for="phone">Phone (optional)</label>
+              <input id="phone" name="phone" />
+            </div>
+            <div style="margin-top:10px">
+              <label for="message">How can we help?</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <div style="margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+              <button class="button btn-primary" type="submit">Send Message</button>
+              <span class="small">Or email us directly at <a href="mailto:tutoring@excelmathacademy.com">tutoring@excelmathacademy.com</a></span>
+            </div>
+            <p class="small" style="margin-top:10px">By submitting, you agree we may contact you about tutoring services. We respect your privacy.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div style="display:flex;align-items:center;gap:.6rem">
+        <svg viewBox="0 0 64 64" width="24" height="24" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#1E3A8A"/><path d="M10 44c9-10 18-15 22-15s13 4 22 15" stroke="#FBBF24" stroke-width="4" fill="none"/><circle cx="32" cy="29" r="3" fill="#FBBF24"/></svg>
+        <strong>Excel Math Academy</strong>
+      </div>
+      <div class="small">© <span id="y"></span> Excel Math Academy • DFW, Texas</div>
+    </div>
+  </footer>
+
+  <script>
+    // current year in footer
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
